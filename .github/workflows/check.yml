@@ -69,7 +69,7 @@ jobs:
           # Also watch every listing with this in its title. SM Cinema lists each
           # format (IMAX, Infinity Vision, ...) as a separate film with its own
           # sessions, so MOVIE_URL alone only ever sees one of them.
-          WATCH_TITLE: Doomsday
+          WATCH_TITLE: Dune
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           MENTION: ${{ secrets.MENTION }}
         run: |
